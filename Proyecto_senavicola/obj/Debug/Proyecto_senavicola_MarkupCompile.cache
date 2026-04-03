@@ -1,0 +1,20 @@
+﻿Proyecto_senavicola
+
+
+winexe
+C#
+.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\
+Proyecto_senavicola
+none
+false
+DEBUG;TRACE
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\App.xaml
+27-785728176
+4-1944236465
+341288427311
+1612070007651
+view\controls\NavBarControl.xaml;view\dialogs\CambiarPasswordAdminDialog.xaml;view\dialogs\Cerrar_sesion.xaml;view\dialogs\DetalleLoteDialog.xaml;view\dialogs\EditarHuevoDialog.xaml;view\dialogs\GestionUsuariosDialog.xaml;view\dialogs\HistorialInsumoDialog.xaml;view\dialogs\MotivoEliminacionDialog.xaml;view\dialogs\PerfilUsuarioDialog.xaml;view\dialogs\ReabastercerInsumoDialog.xaml;view\dialogs\RegistrarGalponDialog.xaml;view\dialogs\RegistrarInsumoDialog.xaml;view\dialogs\RegistrarLoteDialog.xaml;view\dialogs\RegistrarUsuarioDialog.xaml;view\dialogs\SeleccionarAlimentacionDialog.xaml;view\dialogs\SeleccionCamaraDialog.xaml;view\dialogs\SeleccionFormatoReporteDialog.xaml;view\dialogs\UbicarGallinasDialog.xaml;view\pages\ConfiguracionPage.xaml;view\pages\InsumosPage.xaml;view\window\DashboardWindow.xaml;view\pages\GallinasPage.xaml;view\pages\HuevosPage.xaml;view\pages\InicioPage.xaml;view\pages\ReportesPage.xaml;view\window\SignInWindow.xaml;view\window\WelcomeWindow.xaml;
+
+False
+

@@ -1,0 +1,769 @@
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe.config
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignColors.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.EF6.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.Linq.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.dll
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.xml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.AssemblyReference.cache
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.cache
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.lref
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.baml
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.g.resources
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.Properties.Resources.resources
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.GenerateResource.cache
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.CoreCompileInputs.cache
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto.7BAA5717.Up2Date
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.pdb
+D:\ADSO 3145650\Proyecto_Senavicola\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe.config
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.AssemblyReference.cache
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.cache
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.lref
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe.config
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.pdb
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignColors.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.dll
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.pdb
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.pdb
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.pdb
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.xml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.baml
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.g.resources
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.Properties.Resources.resources
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.GenerateResource.cache
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.CoreCompileInputs.cache
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto.7BAA5717.Up2Date
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe
+C:\Users\velas\Downloads\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x86\opencv_videoio_ffmpeg4130.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x64\opencv_videoio_ffmpeg4130_64.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x86\leptonica-1.82.0.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x86\tesseract50.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x64\leptonica-1.82.0.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x64\tesseract50.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe.config
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignColors.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\OpenCvSharp.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Tesseract.dll
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\OpenCvSharp.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.xml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_Content.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.cache
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.lref
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.baml
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.g.resources
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.Properties.Resources.resources
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto.7BAA5717.Up2Date
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.pdb
+C:\Users\LENOVO\Documents\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe.config
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x86\leptonica-1.82.0.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x86\tesseract50.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x64\leptonica-1.82.0.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\x64\tesseract50.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe.config
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignColors.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\OpenCvSharp.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Tesseract.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\itextsharp.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\OpenCvSharp.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\RBush.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Buffers.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Data.SQLite.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Drawing.Common.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Memory.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Text.Json.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\System.ValueTuple.xml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\App.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_Content.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.cache
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.lref
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.baml
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.g.resources
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.Properties.Resources.resources
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto.7BAA5717.Up2Date
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.pdb
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x86\opencv_videoio_ffmpeg455.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\bin\Debug\dll\x64\opencv_videoio_ffmpeg455_64.dll
+C:\Users\LENOVO\Documents\2026\janier\vs\Proyecto_senavicola\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe.config
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\dll\x86\OpenCvSharpExtern.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\dll\x86\opencv_videoio_ffmpeg455.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\dll\x64\OpenCvSharpExtern.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\dll\x64\opencv_videoio_ffmpeg455_64.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\x86\leptonica-1.82.0.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\x86\tesseract50.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\x64\leptonica-1.82.0.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\x64\tesseract50.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe.config
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.exe
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Proyecto_senavicola.pdb
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\AForge.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\AForge.Video.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ClosedXML.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\EntityFramework.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\itextsharp.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\LiveCharts.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\MaterialDesignColors.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\OpenCvSharp.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\RBush.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Buffers.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Data.SQLite.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Data.SQLite.EF6.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Data.SQLite.Linq.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Drawing.Common.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Memory.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Text.Json.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.ValueTuple.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Tesseract.dll
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\AForge.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\AForge.Video.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\AForge.Video.DirectShow.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\BouncyCastle.Cryptography.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ClosedXML.pdb
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ClosedXML.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ClosedXML.Parser.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Emgu.CV.Bitmap.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetFramework.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Emgu.CV.Platform.NetStandard.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\EntityFramework.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\EntityFramework.SqlServer.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\ExcelNumberFormat.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\itextsharp.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\LiveCharts.pdb
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\LiveCharts.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.pdb
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\LiveCharts.Wpf.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\OpenCvSharp.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\RBush.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\SixLabors.Fonts.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Buffers.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Data.SQLite.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Drawing.Common.pdb
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Drawing.Common.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.IO.Pipelines.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Memory.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Numerics.Vectors.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Text.Encodings.Web.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Text.Json.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\bin\Debug\System.ValueTuple.xml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.AssemblyReference.cache
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\App.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\controls\NavBarControl.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\CambiarPasswordAdminDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\Cerrar_sesion.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\DetalleLoteDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\EditarHuevoDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\GestionUsuariosDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\HistorialInsumoDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\MotivoEliminacionDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\PerfilUsuarioDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\ReabastercerInsumoDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarGalponDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarInsumoDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarLoteDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\RegistrarUsuarioDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionarAlimentacionDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionCamaraDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\SeleccionFormatoReporteDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\dialogs\UbicarGallinasDialog.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\window\DashboardWindow.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\window\SignInWindow.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\App.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_Content.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.cache
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola_MarkupCompile.lref
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\ConfiguracionPage.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\InsumosPage.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\GallinasPage.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\HuevosPage.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\InicioPage.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\pages\ReportesPage.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\view\window\WelcomeWindow.baml
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.g.resources
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.Properties.Resources.resources
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.GenerateResource.cache
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto.7BAA5717.Up2Date
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.exe
+C:\xampp\htdocs\ADSO-3145650 JANIER\AvìcolaSENA\C#\proyecto-main\Proyecto_senavicola\obj\Debug\Proyecto_senavicola.pdb
